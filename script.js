@@ -70,6 +70,25 @@ async function catalogo() {
     
 }
 
+function selecionarTema(){
+  const botaoTema = document.getElementById('theme-toggle')
+
+  if(!botaoTema) return;
+
+  botaoTema.addEventListener('click', () =>{
+    const html = document.documentElement;
+
+    const temaAtual = html.getAttribute('data-theme') || 'dark';
+
+    const novoTema = temaAtual === 'dark' ? 'light' : 'dark';
+
+    html.setAttribute('data-theme', novoTema);
+    
+    localStorage.setItem('theme', novoTema);
+  });
+}
+selecionarTema()
+
 if(window.location.pathname.includes('index.html')){
 paginasInicial();
 } else if(
