@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PokéStore - Detalhes</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <script>
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+  </script>
+</head>
+<body>
+  <header class="glass-header">
+    <div class="logo">PokéStore<span>.</span></div>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="catalogo.html">Catálogo</a>
+      <button id="theme-toggle" class="btn-theme">🌓</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="pokemon-detail-section">
+      <div id="pokemon-detail" class="pokemon-detail-container">
+        <!-- Placeholder -->
+        <div class="detail-placeholder">
+          <h1>Carregando detalhes...</h1>
+          <div class="detail-skeleton"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 PokéStore - Dados da PokéAPI</p>
+  </footer>
+
+  <script src="poke.js"></script>
+</body>
+</html>

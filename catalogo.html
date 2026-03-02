@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PokéStore - Catálogo</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <script>
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+  </script>
+</head>
+<body>
+  <header class="glass-header">
+    <div class="logo">PokéStore<span>.</span></div>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="catalogo.html" class="active">Catálogo</a>
+      <button id="theme-toggle" class="btn-theme">🌓</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="catalog-section">
+      <h2>Catálogo de Pokémon</h2>
+      <div id="pokemon-list" class="grid-container">
+        <!-- Placeholder -->
+        <article class="pokemon-card placeholder-card">
+          <div class="card-img-wrapper">
+            <img src="https://placehold.co/600x400/1e293b/6366f1?text=Carregando" alt="Loading" class="card-img">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Carregando...</h3>
+            <p class="pokemon-type">Tipo: ???</p>
+            <a href="#" class="btn-primary btn-small">Ver Detalhes</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 PokéStore - Dados da PokéAPI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
